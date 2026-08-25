@@ -1,0 +1,8 @@
+IAM Provisioning Report
+=======================
+rahul-dev : User created
+rahul-dev : ReadOnlyAccess attached
+rahul-admin : User created
+rahul-admin : AdministratorAccess attached
+rahul-s3 : User created
+rahul-s3 : CustomS3Policy attached

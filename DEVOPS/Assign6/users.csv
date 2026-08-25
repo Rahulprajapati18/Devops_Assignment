@@ -1,0 +1,4 @@
+username,policy
+rahul-dev,ReadOnlyAccess
+rahul-admin,AdministratorAccess
+rahul-s3,CustomS3Policy
